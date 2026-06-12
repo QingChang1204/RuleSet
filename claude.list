@@ -7,6 +7,7 @@ DOMAIN,browser.events.data.microsoft.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,gravatar.com
+DOMAIN-SUFFIX,datadoghq.com
 DOMAIN-SUFFIX,wp.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,googleapis.com
