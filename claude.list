@@ -40,8 +40,6 @@ DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,npmjs.org
 DOMAIN-SUFFIX,cloudfront.net
-DOMAIN-SUFFIX,grok.com
-DOMAIN-SUFFIX,x.ai
 DOMAIN-KEYWORD,claude
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,bing
