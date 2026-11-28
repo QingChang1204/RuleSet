@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,chatgpt
